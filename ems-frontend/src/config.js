@@ -1,0 +1,1 @@
+export const COLLEGE_EMAIL_DOMAIN = '@vitbhopal.ac.in'

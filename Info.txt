@@ -1,0 +1,6 @@
+Backend: Python 3, Django
+Database: SQLite during development, PostgreSQL for the final version
+Frontend: Django templates with Tailwind CSS or Bootstrap; add a little JavaScript for the schedule view if needed
+Useful packages: django-crispy-forms or Django's built-in forms, and a CSV export using Python's standard library
+Testing: Django's built-in test framework, which covers your test case table directly
+Deployment (if required): Render or PythonAnywhere, which both have free tiers
