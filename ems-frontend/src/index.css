@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+/* Opt out of the browser's automatic dark mode so the light design renders as intended */
+:root {
+  color-scheme: light;
+}
+
+/* Chrome/Edge autofill paints inputs yellow or blue; keep them white with dark text */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+  box-shadow: 0 0 0 1000px #ffffff inset;
+  -webkit-text-fill-color: #0f172a;
+  caret-color: #0f172a;
+  transition: background-color 9999s ease-in-out 0s;
+}
